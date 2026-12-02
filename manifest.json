@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "packs": [
     {
       "n": 1,
@@ -8,6 +8,14 @@
       "size": 1986,
       "ts": 1795921267604,
       "items": 2
+    },
+    {
+      "n": 2,
+      "file": "packs\/2.json",
+      "sha256": "581ca4c27ab8f96427fc59adcce19ba205503ef572b2f7f5bdfe2d120327bbbf",
+      "size": 19758,
+      "ts": 1796198608708,
+      "items": 1
     }
   ]
 }
