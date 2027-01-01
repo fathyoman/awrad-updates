@@ -1,5 +1,5 @@
 {
-  "version": 65,
+  "version": 66,
   "packs": [
     {
       "n": 1,
@@ -519,6 +519,14 @@
       "sha256": "fd8a2615455331f90137baba02b314b0518c33aa4093d95a25aa69da5db72939",
       "size": 67,
       "ts": 1797887532371,
+      "items": 1
+    },
+    {
+      "n": 66,
+      "file": "packs\/66.json",
+      "sha256": "bd4aad1ceba383d7cce0475035cb3d3acc38e89579ee2f2c4085009885809e71",
+      "size": 66,
+      "ts": 1798802685634,
       "items": 1
     }
   ]
